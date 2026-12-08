@@ -17,6 +17,7 @@ require("lazy").setup({
         end
     },
 
+    { import = "pavlydev/treesitter"     },
     { import = "pavlydev/telescope"     },
     { import = "pavlydev/treesitter"    },
     { import = "pavlydev/harpoon"       },
