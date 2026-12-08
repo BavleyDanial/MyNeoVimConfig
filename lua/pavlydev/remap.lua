@@ -11,7 +11,8 @@ vim.keymap.set("i", "{", "{}<Left>")
 vim.keymap.set("i", "(", "()<Left>")
 vim.keymap.set("i", "[", "[]<Left>")
 
-vim.keymap.set("n", "<C-S>", "<C-6>")
+vim.keymap.set("n", "<C-s>", "<C-x>")
+vim.keymap.set("n", "<leader>vs", "<C-6>")
 
 if vim.g.neovide then
     vim.keymap.set("n", "<C-=>", function()
