@@ -43,7 +43,6 @@ vim.opt.hlsearch = true
 vim.opt.incsearch = true
 
 vim.opt.termguicolors = true
-vim.opt.colorcolumn = "80"
 
 vim.keymap.set('n', '<Esc>', '<cmd>nohlsearch<CR>')
 
